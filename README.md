@@ -1,1 +1,3 @@
 # learning-notes
+
+day 02 of learning some tech 
